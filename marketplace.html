@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="I refactored a multi-vendor marketplace to support API-based authentication, integrated Razorpay payments, and built a seller analytics dashboard.">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Digital Marketplace | Soham Kamble</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="nav wrap">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" width="34" height="34" alt=""> Soham Kamble</a>
+      <nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+      <div class="nav-actions">
+        <a class="button small resume-link" href="assets/Soham-Kamble-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <button class="button small theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap case-page" id="main">
+    <a class="text-link back" href="index.html#marketplace">Back to selected work</a>
+    <p class="eyebrow">E-commerce / Payments</p>
+    <h1>Digital Marketplace</h1>
+    <p class="intro">I refactored a multi-vendor marketplace to support API-based authentication, integrated Razorpay payments, and built a seller analytics dashboard.</p>
+    <ul class="tags" aria-label="Technologies"><li>Django REST Framework</li><li>PostgreSQL</li><li>Razorpay</li><li>Chart.js</li></ul>
+    <div class="case-grid">
+      <section><h2>Authentication</h2><p>I migrated the backend from session-based authentication to Django REST Framework and JWTs. Seller-level permissions restrict access, and tokens are blacklisted on logout.</p></section>
+      <section><h2>Payment lifecycle</h2><p>I integrated Razorpay and verified webhooks server-side. The integration handles order confirmation, payment failures, and edge cases in the checkout flow.</p></section>
+      <section><h2>Seller analytics and deployment</h2><p>I built the dashboard in Chart.js, optimized PostgreSQL queries, and added pagination. I deployed the app on Render and configured its database, environment variables, migrations, and static assets.</p></section>
+    </div>
+    <div class="actions">
+      <a class="button primary" href="https://multi-vendor-digital-marketplace.onrender.com/" target="_blank" rel="noopener">Open live demo</a>
+      <a class="button" href="index.html#contact">Contact Soham</a>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" width="30" height="30" alt=""> Soham Kamble</a>
+    <div><a href="https://github.com/Soham-Kamble" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/soham-kamble/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </footer>
+</body>
+</html>

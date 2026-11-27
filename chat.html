@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="I built an authenticated, multi-room chat application with real-time delivery and stored message history.">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Real-Time Chat Application | Soham Kamble</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="nav wrap">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" width="34" height="34" alt=""> Soham Kamble</a>
+      <nav aria-label="Main navigation"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+      <div class="nav-actions">
+        <a class="button small resume-link" href="assets/Soham-Kamble-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <button class="button small theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode" hidden>
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap case-page" id="main">
+    <a class="text-link back" href="index.html#chat">Back to selected work</a>
+    <p class="eyebrow">Messaging / Real-time</p>
+    <h1>Real-Time Chat Application</h1>
+    <p class="intro">I built an authenticated, multi-room chat application with real-time delivery and stored message history.</p>
+    <ul class="tags" aria-label="Technologies"><li>Python</li><li>Django Channels</li><li>WebSockets</li><li>ASGI</li><li>PostgreSQL</li><li>Tailwind CSS</li></ul>
+    <div class="case-grid">
+      <section><h2>Message delivery</h2><p>I used Django Channels and WebSockets over ASGI for real-time updates, with async Django views for the application.</p></section>
+      <section><h2>Rooms and history</h2><p>I designed a normalized PostgreSQL schema for rooms and message history so conversations can be retrieved after users reconnect.</p></section>
+      <section><h2>Browser interface</h2><p>I built a responsive Tailwind CSS frontend with authenticated access to the application and support for multiple chat rooms.</p></section>
+    </div>
+    <div class="actions">
+      <a class="button primary" href="index.html#contact">Contact Soham</a>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" width="30" height="30" alt=""> Soham Kamble</a>
+    <div><a href="https://github.com/Soham-Kamble" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/soham-kamble/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </footer>
+</body>
+</html>
